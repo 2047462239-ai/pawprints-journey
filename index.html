@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#28584c">
+  <meta name="description" content="爪印终程宠物生命终程透明服务平台，林海丽产品项目交互原型。">
+  <title>爪印终程 · 让每一次告别，都被温柔以待</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-strip">项目交互原型 <span>依据林海丽《宠物善终服务平台产品管理策划书》制作 · 服务、价格与人物均为演示</span><button data-go="map">查看页面层级</button></div>
+  <header class="topbar container">
+    <a href="#/" class="brand" aria-label="爪印终程首页"><span class="brand-mark" id="logo"></span><span><span class="brand-name">爪印终程</span><span class="brand-sub">PAWPRINTS JOURNEY</span></span></a>
+    <nav class="nav" aria-label="主要导航">
+      <a href="#/" class="nav-link" data-nav="home">首页</a>
+      <a href="#/services" class="nav-link" data-nav="services">善终服务</a>
+      <a href="#/orders" class="nav-link" data-nav="orders">全程守护</a>
+      <a href="#/memorial" class="nav-link" data-nav="memorial">云端纪念</a>
+      <a href="#/support" class="nav-link" data-nav="support">陪伴与支持</a>
+    </nav>
+    <div class="header-actions"><button class="iconbtn" data-action="city" aria-label="选择服务城市"><span data-icon="pin"></span><span id="city-label">上海 · 演示</span></button><a href="#/profile" class="btn secondary small">我的档案</a></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="footer"><div class="container row between"><div class="brand"><span data-icon="paw"></span><span>爪印终程 <small>陪伴有终点，爱没有。</small></span></div><div class="row"><a href="#/trust">透明服务说明</a><button data-action="privacy">隐私与授权</button><a href="#/map">原型导航</a></div></div><div class="container footer-bottom">林海丽 · 产品管理项目交互演示　｜　所有操作仅用于体验，不产生真实预约、付款或对外联系。</div></footer>
+  <nav class="mobile-nav" aria-label="移动端导航"><a href="#/" data-nav="home"><span data-icon="home"></span>首页</a><a href="#/services" data-nav="services"><span data-icon="leaf"></span>服务</a><a href="#/orders" data-nav="orders"><span data-icon="shield"></span>守护</a><a href="#/memorial" data-nav="memorial"><span data-icon="heart"></span>纪念</a><a href="#/profile" data-nav="profile"><span data-icon="user"></span>我的</a></nav>
+  <div id="modal-root"></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
